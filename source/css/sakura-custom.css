@@ -1,0 +1,68 @@
+.post-content {
+  border: 1px solid rgba(233, 141, 169, 0.16);
+  border-radius: 1.2rem;
+  box-shadow: 0 0.6rem 1.8rem rgba(233, 141, 169, 0.12);
+}
+
+.post-title {
+  color: #9B496C;
+}
+
+.markdown p {
+  margin: 1rem 0;
+}
+
+.markdown h2 {
+  margin: 2.5rem 0 1.2rem;
+  padding: 0.2rem 0 0.5rem 0.75rem;
+  border-left: 0.3rem solid var(--theme-color);
+  border-bottom: 1px solid rgba(247, 199, 212, 0.8);
+  color: #9B496C;
+}
+
+.markdown h3 {
+  margin: 1.9rem 0 0.9rem;
+  color: #9B496C;
+}
+
+.markdown h2::before {
+  color: var(--theme-color);
+}
+
+.markdown h3::before {
+  color: var(--theme-color-light-2);
+}
+
+.markdown blockquote {
+  margin: 1.6rem 0;
+  padding: 0.75rem 1rem;
+  border-left-color: var(--theme-color);
+  border-radius: 0.2rem 0.8rem 0.8rem 0.2rem;
+  background-color: rgba(247, 199, 212, 0.28);
+}
+/* 修复单独渲染时丢失的横幅背景 */
+body[bg-style="fixed"]::before {
+  background-image: url("/images/sakura/banner.webp") !important;
+  background-position: right center !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+}
+
+/* 站点名：莓果玫瑰色 */
+#site-name h1,
+#site-name div,
+header[custom] #site-name h1,
+header[custom] #site-name div {
+  color: #9B496C !important;
+}
+
+/* 搜索和三条横线图标 */
+#nav-function div a,
+header[custom] #nav-function div a {
+  color: #E98DA9 !important;
+}
+@media (min-width: 901px) {
+  #home-content {
+    flex-direction: row !important;
+  }
+}

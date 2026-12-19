@@ -68,12 +68,12 @@ menu_options:
 
 # Search Function
 search:
-  enable: false # Whether to enable search function
+  enable: true # Whether to enable search function
   type: local # Search system type, support: local
   # Local Search
   local:
     # Show top n results per article, show all results by setting to -1
-    top_n_per_article: 1
+    top_n_per_article: -1
     # Preload the search data when the page loads
     preload: false
 
@@ -124,7 +124,7 @@ sidebar:
     enable: true # Whether to show information card
     type: author # Which type of avatar to show, site or author
     status: # Status next to the avatar
-      emoji: ⭐ # false or emoji
+      emoji: 🌸 # false or emoji
       desc: 絶対だいじょ！
     link: # Url for image clicking
     desc: # Describe yourself or say something
