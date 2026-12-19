@@ -370,3 +370,68 @@ body[data-mode="dark"] *::-webkit-scrollbar-thumb {
 body[data-mode="dark"] *::-webkit-scrollbar-thumb:hover {
   background: linear-gradient(180deg, #FFD4DF, #F29DB6);
 }
+/* ==================================================
+   小樱主题：页脚星印与柔和玻璃底
+   ================================================== */
+
+.footer {
+  position: relative;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(233, 141, 169, 0.16);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 248, 243, 0.26),
+    rgba(255, 248, 243, 0.68)
+  );
+  backdrop-filter: blur(10px);
+}
+
+.footer::before {
+  content: "✦";
+  position: absolute;
+  top: -0.85rem;
+  left: 50%;
+  width: 2.2rem;
+  height: 1.6rem;
+  transform: translateX(-50%);
+  border-radius: 999px;
+  background: #FFF8F3;
+  color: #F4D37A;
+  font-size: 1rem;
+  line-height: 1.6rem;
+  text-align: center;
+  box-shadow: 0 0.2rem 0.7rem rgba(233, 141, 169, 0.16);
+  pointer-events: none;
+}
+
+#footer-copyright {
+  color: #9B496C;
+  font-weight: 600;
+  letter-spacing: 0.04rem;
+}
+
+#footer-statistic {
+  margin-top: 0.15rem;
+  color: var(--font-color-light-1);
+  letter-spacing: 0.03rem;
+}
+
+/* 夜间页脚 */
+body[data-mode="dark"] .footer {
+  border-top-color: rgba(242, 157, 182, 0.18);
+  background: linear-gradient(
+    180deg,
+    rgba(37, 29, 33, 0.42),
+    rgba(37, 29, 33, 0.92)
+  );
+}
+
+body[data-mode="dark"] .footer::before {
+  background: #251D21;
+  color: #F4D37A;
+  box-shadow: 0 0.2rem 0.8rem rgba(0, 0, 0, 0.25);
+}
+
+body[data-mode="dark"] #footer-copyright {
+  color: #F5B1C5;
+}
