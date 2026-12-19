@@ -239,3 +239,48 @@ body[data-mode="dark"] .post-content img,
 body[data-mode="dark"] .markdown img {
   filter: brightness(0.64) saturate(0.84) !important;
 }
+/* 卡片顶部：粉金渐变细线 */
+.home-article,
+.sidebar-card,
+.post-content {
+  position: relative;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.home-article::before,
+.sidebar-card::before,
+.post-content::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 26%;
+  right: 26%;
+  z-index: 3;
+  height: 2px;
+  border-radius: 999px;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #F7C7D4 22%,
+    #F4D37A 50%,
+    #F7C7D4 78%,
+    transparent
+  );
+  opacity: 0.76;
+}
+
+/* 悬停时边框稍微变亮 */
+.home-article:hover,
+.sidebar-card:hover,
+.post-content:hover {
+  border-color: rgba(233, 141, 169, 0.34) !important;
+}
+@media (max-width: 900px) {
+  .home-article::before,
+  .sidebar-card::before,
+  .post-content::before {
+    left: 16%;
+    right: 16%;
+  }
+}
