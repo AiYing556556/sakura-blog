@@ -39,7 +39,7 @@ global:
     type: uc # Icon Style Type, uc or ta or other custom collection
   selectable: true # Whether users can select text
   # Change page title when page onblur, false or onblur title text
-  onblur_title: "Please Come Back～✧(´▽`ʃ♡ƪ)"
+  onblur_title: "欢迎回来～🌸"
   mouse_click_style: false # Whether to display colorful heart when clicking
 
 # Font Customization
@@ -135,7 +135,7 @@ sidebar:
         # email: brand-mail || contact@jumao.simplelogin.com
         github: brand-github || https://github.com/AiYing556556
   # Show announcement card, false or announcement text, markdown available
-  announcement: 
+  announcement: "🌸 欢迎来到 Aiying 的小站，这里记录了我的开发学习历程。"
   # Links card
   links:
     enable: false # Whether to show additional links
@@ -163,7 +163,7 @@ toolbar:
   setting_enable: true # Whether to show setting button(color mode/font size/share)
   color_mode: true # Whether users can switch light/dark mode
   font_size_setting: true # Whether users can resize post font
-  share: true # Whether to display share page button
+  share: false # Whether to display share page button
 
 # Homepage Customization
 home:
@@ -190,10 +190,10 @@ tag:
 # Posts Customization
 post:
   excerpt_length: 200 # Max length of auto excerpt
-  wordcount: false # Whether to show post wordcount
+  wordcount: true # Whether to show post wordcount
   # Reading time
   min2read:
-    enable: false # Whether to show estimated reading time
+    enable: true # Whether to show estimated reading time
     cn: 350 # Reading speed of Chinese
     en: 200 # Reading speed of English
   view: false # Whether to display post view data
@@ -204,12 +204,12 @@ post:
   toc:
     enable: true # Whether to generate post TOC
     show: true # Whether to open post TOC automatically
-    number: false # Whether to display TOC list number
+    number: true # Whether to display TOC list number
     max_depth: 3 # Maximum heading depth of generated TOC
     max_items: Infinity # Maximum number of items in generated toc, Infinity or number
   # Post reward module
   reward:
-    enable: true # Whether to show post reward module
+    enable: false # Whether to show post reward module
     outer_text: # Text under reward button
     inner_text: # Text in reward module
     # Credits list
@@ -231,7 +231,7 @@ post:
 
 # Image Configuration
 image:
-  image_caption: false # Whether to display image caption(alt text) in posts and pages
+  image_caption: true # Whether to display image caption(alt text) in posts and pages
   loding_image: assets/images/Meow-Loading.webp # Display loading image when target image is not loaded
   rounded_corners: true # Whether to display images with rounded corners
 
@@ -347,7 +347,7 @@ album:
 
 # Music Player Module
 music:
-  enable: true # Whether to enable global music player
+  enable: false # Whether to enable global music player
   autoplay: false # Whether to play music automatically
   loop: all # How to loop music, all or one or none
   order: list # Play Music in which order, list or random
