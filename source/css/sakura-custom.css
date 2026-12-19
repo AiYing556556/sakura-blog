@@ -324,3 +324,49 @@ body[data-mode="dark"] .home-article-tags a:hover {
   background: #F29DB6;
   color: #20181C !important;
 }
+/* ==================================================
+   小樱主题：自定义滚动条
+   ================================================== */
+
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #E98DA9 rgba(247, 199, 212, 0.18);
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  border-radius: 999px;
+  background: rgba(247, 199, 212, 0.16);
+}
+
+*::-webkit-scrollbar-thumb {
+  border: 2px solid #FFF8F3;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #F7C7D4, #E98DA9);
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #F29DB6, #D97898);
+}
+
+/* 夜间滚动条 */
+body[data-mode="dark"] {
+  scrollbar-color: #F29DB6 #251D21;
+}
+
+body[data-mode="dark"] *::-webkit-scrollbar-track {
+  background: rgba(242, 157, 182, 0.1);
+}
+
+body[data-mode="dark"] *::-webkit-scrollbar-thumb {
+  border-color: #251D21;
+  background: linear-gradient(180deg, #F7C7D4, #D97898);
+}
+
+body[data-mode="dark"] *::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #FFD4DF, #F29DB6);
+}
