@@ -66,3 +66,22 @@ header[custom] #nav-function div a {
     flex-direction: row !important;
   }
 }
+/* 恢复文字选择 */
+html,
+body,
+body *,
+.post,
+.post *,
+.markdown,
+.markdown *,
+header,
+footer,
+.sidebar-card,
+.sidebar-card * {
+  -webkit-user-select: text !important;
+  user-select: text !important;
+}
+#home-banner-title {
+  color: #9B496C !important;
+  text-shadow: 0 2px 6px rgba(255, 248, 243, 0.75) !important;
+}
