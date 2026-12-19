@@ -124,16 +124,16 @@ sidebar:
     enable: true # Whether to show information card
     type: author # Which type of avatar to show, site or author
     status: # Status next to the avatar
-      emoji: 🌸 # false or emoji
-      desc: 絶対だいじょうぶだよ# Describe the status
+      emoji: ⭐ # false or emoji
+      desc: 絶対だいじょ！
     link: # Url for image clicking
     desc: # Describe yourself or say something
     statistic: true # Whether to show the total number of articles, categories and tags
     social: # Social profiles
-      enable: false # Whether to show social module
+      enable: true # Whether to show social module
       list: # Social name: social icon || social link
         # email: brand-mail || contact@jumao.simplelogin.com
-        # github: brand-github || https://github.com/chanwj
+        github: brand-github || https://github.com/AiYing556556
   # Show announcement card, false or announcement text, markdown available
   announcement: 
   # Links card
