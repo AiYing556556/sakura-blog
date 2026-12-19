@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sakura-blog-3sq.pages.dev/sitemap.xml

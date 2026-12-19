@@ -7,6 +7,9 @@ title: Aiying
 subtitle: '行こうよ 行こうよ 行こうよ 翼広げ'
 description: '记录学习·生活·魔法'
 keywords:
+  - Aiying
+  - 生活记录
+  - 学习记录
 author: Aiying
 language: zh-CN
 timezone: 'Asia/Shanghai'
@@ -102,3 +105,13 @@ theme: meow
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
   type: ''
+
+search:
+  path: search.xml
+  field: post
+  content: true
+  format: html
+
+sitemap:
+  path: sitemap.xml
+ 
