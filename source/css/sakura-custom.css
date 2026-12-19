@@ -85,3 +85,157 @@ footer,
   color: #9B496C !important;
   text-shadow: 0 2px 6px rgba(255, 248, 243, 0.75) !important;
 }
+/* ==================================================
+   小樱主题：暖莓色黑夜模式
+   ================================================== */
+
+body[data-mode="dark"] {
+  --theme-color: #F29DB6;
+  --theme-color-light-1: #F8CBD8;
+  --theme-color-light-2: #F4B0C4;
+  --theme-color-light-3: #D98BA3;
+  --theme-color-transparent-1: rgba(242, 157, 182, 0.55);
+  --theme-color-dark-1: #D97898;
+
+  --background-color: #251D21;
+  --background-color-transparent-1: rgba(37, 29, 33, 0.88);
+  --background-color-transparent-2: rgba(37, 29, 33, 0.72);
+  --background-color-transparent-3: rgba(37, 29, 33, 0.42);
+
+  --background-color-grey: #4B3941;
+  --background-color-grey-light-1: #342A2E;
+  --background-color-grey-light-2: #2D2529;
+  --background-color-grey-transparent: rgba(75, 57, 65, 0.30);
+  --background-color-grey-transparent-2: rgba(75, 57, 65, 0.18);
+
+  --background-color-body: #181316;
+  --background-color-page: rgba(37, 29, 33, 0.90);
+
+  --font-color: #F5E9EE;
+  --font-color-light-1: #D8C8CE;
+  --font-color-light-2: #B7A5AC;
+  --font-color-light-3: #86747C;
+  --font-color-invert: #FFF8F3;
+
+  --link-hover-font-color: #20181C;
+  --card-border-color: #4A3740;
+  --meow-card-shadow: 0 0.6rem 1.8rem rgba(0, 0, 0, 0.25);
+}
+
+/* 压暗背景图，避免影响夜间阅读 */
+body[data-mode="dark"][bg-style="fixed"]::before {
+  filter: brightness(0.36) saturate(0.78);
+  transition: filter 0.3s ease;
+}
+
+body[data-mode="dark"][bg-style="fixed"][blur]::before {
+  filter: brightness(0.36) saturate(0.78) blur(0.5rem);
+}
+
+/* 夜间卡片颜色与阴影 */
+body[data-mode="dark"] .home-article,
+body[data-mode="dark"] .sidebar-card,
+body[data-mode="dark"] .post-content {
+  border-color: rgba(242, 157, 182, 0.18);
+  box-shadow: 0 0.65rem 2rem rgba(0, 0, 0, 0.28);
+}
+
+/* 夜间站点标题与导航图标 */
+body[data-mode="dark"] #site-name h1,
+body[data-mode="dark"] #site-name div,
+body[data-mode="dark"] header[custom] #site-name h1,
+body[data-mode="dark"] header[custom] #site-name div {
+  color: #F5B1C5 !important;
+}
+
+body[data-mode="dark"] #nav-function div a,
+body[data-mode="dark"] header[custom] #nav-function div a {
+  color: #F29DB6 !important;
+}
+
+/* 夜间首页大标题 */
+body[data-mode="dark"] #home-banner-title {
+  color: #FFF1F5 !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55) !important;
+}
+
+/* 夜间文章标题与正文点缀 */
+body[data-mode="dark"] .post-title,
+body[data-mode="dark"] .markdown h2,
+body[data-mode="dark"] .markdown h3 {
+  color: #F5B1C5 !important;
+}
+
+body[data-mode="dark"] .markdown h2 {
+  border-bottom-color: rgba(242, 157, 182, 0.28);
+}
+
+body[data-mode="dark"] .markdown blockquote {
+  background-color: rgba(242, 157, 182, 0.12);
+}
+
+/* 金色选中效果在夜间更清楚 */
+body[data-mode="dark"] ::selection {
+  background: #F4D37A;
+  color: #2A2024;
+}
+/* 夜间模式：压低头像和文章图片亮度 */
+body[data-mode="dark"] #sidebar-info-img img,
+body[data-mode="dark"] .banner-avatar img {
+  filter: brightness(0.78) saturate(0.88);
+  transition: filter 0.25s ease;
+}
+
+body[data-mode="dark"] #sidebar-info-img:hover img {
+  filter: brightness(0.9) saturate(0.95);
+}
+
+/* 夜间模式：压暗首页文章封面 */
+body[data-mode="dark"] .home-article-cover img {
+  filter: brightness(0.72) saturate(0.84);
+  transition: filter 0.25s ease;
+}
+
+body[data-mode="dark"] .home-article:hover .home-article-cover img {
+  filter: brightness(0.86) saturate(0.92);
+}
+
+/* 夜间模式：压暗文章正文和文档中的图片 */
+body[data-mode="dark"] .markdown img,
+body[data-mode="dark"] .post img {
+  filter: brightness(0.8) saturate(0.88);
+  transition: filter 0.25s ease;
+}
+
+body[data-mode="dark"] .markdown img:hover,
+body[data-mode="dark"] .post img:hover {
+  filter: brightness(0.92) saturate(0.95);
+}
+/* 黑夜模式：强制压暗首页文章封面，并叠加半透明遮罩 */
+body[data-mode="dark"] .home-article-cover {
+  position: relative;
+}
+
+body[data-mode="dark"] .home-article-cover img {
+  filter: brightness(0.58) saturate(0.82) !important;
+}
+
+body[data-mode="dark"] .home-article-cover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(24, 19, 22, 0.24),
+    rgba(24, 19, 22, 0.46)
+  );
+}
+
+/* 文章正文中的封面和插图也再压暗 */
+body[data-mode="dark"] .post-content .postcover,
+body[data-mode="dark"] .post-content img,
+body[data-mode="dark"] .markdown img {
+  filter: brightness(0.64) saturate(0.84) !important;
+}
