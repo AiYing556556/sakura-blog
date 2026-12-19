@@ -284,3 +284,43 @@ body[data-mode="dark"] .markdown img {
     right: 16%;
   }
 }
+/* 首页文章卡片：标签改为浅粉胶囊 */
+.home-article-tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.home-article-tags a {
+  padding: 0.08rem 0.48rem !important;
+  border-radius: 999px !important;
+  background: rgba(247, 199, 212, 0.28);
+  color: #9B496C !important;
+  line-height: 1.45;
+  transition:
+    color 0.25s ease,
+    background-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.home-article-tags a:not(:last-child)::after {
+  content: "" !important;
+}
+
+.home-article-tags a:hover {
+  background: #E98DA9;
+  color: #FFF8F3 !important;
+  transform: translateY(-1px);
+}
+
+/* 夜间模式标签 */
+body[data-mode="dark"] .home-article-tags a {
+  background: rgba(242, 157, 182, 0.16);
+  color: #F5B1C5 !important;
+}
+
+body[data-mode="dark"] .home-article-tags a:hover {
+  background: #F29DB6;
+  color: #20181C !important;
+}
