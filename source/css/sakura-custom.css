@@ -435,3 +435,135 @@ body[data-mode="dark"] .footer::before {
 body[data-mode="dark"] #footer-copyright {
   color: #F5B1C5;
 }
+/* ==================================================
+   深色模式：整体收敛亮度
+   ================================================== */
+
+body[data-mode="dark"] {
+  --theme-color: #D98FA5;
+  --theme-color-light-1: #E2AFBE;
+  --theme-color-light-2: #D89BAC;
+  --theme-color-light-3: #B47789;
+  --theme-color-transparent-1: rgba(217, 143, 165, 0.42);
+  --theme-color-dark-1: #BF758C;
+}
+
+/* 页头星之杖 Logo 降亮 */
+body[data-mode="dark"] #site-icon img,
+body[data-mode="dark"] #menu-aside-info img {
+  filter: brightness(0.72) saturate(0.86);
+  transition: filter 0.3s ease;
+}
+
+body[data-mode="dark"] #site-icon:hover img {
+  filter: brightness(0.9) saturate(0.94);
+}
+
+/* 页头站点名 */
+body[data-mode="dark"] #site-name h1,
+body[data-mode="dark"] #site-name div,
+body[data-mode="dark"] header[custom] #site-name h1,
+body[data-mode="dark"] header[custom] #site-name div {
+  color: #D39BAD !important;
+}
+
+/* 搜索文字、菜单和搜索图标 */
+body[data-mode="dark"] #nav-function div a,
+body[data-mode="dark"] header[custom] #nav-function div a {
+  color: #D98FA5 !important;
+}
+
+body[data-mode="dark"] #search-btn span {
+  color: #D98FA5;
+  background: rgba(37, 29, 33, 0.25);
+}
+
+/* 首页大标题由亮白改成柔和的灰粉 */
+body[data-mode="dark"] #home-banner-title {
+  color: #DFC8D0 !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65) !important;
+}
+
+/* 文章标题与页脚文字同步降亮 */
+body[data-mode="dark"] .post-title,
+body[data-mode="dark"] .markdown h2,
+body[data-mode="dark"] .markdown h3 {
+  color: #DDA3B5 !important;
+}
+
+body[data-mode="dark"] #footer-copyright {
+  color: #D39BAD;
+}
+
+/* 深色滚动条压成低亮度莓果色 */
+body[data-mode="dark"] {
+  scrollbar-color: #A85D74 #251D21;
+}
+
+body[data-mode="dark"] *::-webkit-scrollbar-track {
+  background: rgba(217, 143, 165, 0.07);
+}
+
+body[data-mode="dark"] *::-webkit-scrollbar-thumb {
+  border-color: #251D21;
+  background: linear-gradient(180deg, #B86B82, #8F4D62);
+}
+
+body[data-mode="dark"] *::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #C97B92, #A85D74);
+}
+/* 深色模式：侧栏卡片不显示顶部粉金细线 */
+body[data-mode="dark"] .sidebar-card::before {
+  display: none !important;
+  content: none !important;
+}
+
+/* 深色模式：个人介绍卡边框进一步降低存在感 */
+body[data-mode="dark"] #sidebar-info {
+  border-color: rgba(217, 143, 165, 0.1) !important;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.22) !important;
+}
+
+body[data-mode="dark"] #sidebar-info:hover {
+  border-color: rgba(217, 143, 165, 0.18) !important;
+}
+/* 文章正文底部标签：与首页标签保持统一 */
+.post-tail-tags {
+  gap: 0.35rem 0.4rem;
+  margin-top: 2rem;
+}
+
+.post-tail-tags a {
+  padding: 0.16rem 0.62rem !important;
+  border-radius: 999px !important;
+  background: rgba(247, 199, 212, 0.26);
+  color: #9B496C !important;
+  line-height: 1.5;
+  transition:
+    color 0.25s ease,
+    background-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+/* 关闭 Meow 原来悬浮时拉伸的整块背景层 */
+.post-tail-tags a::after {
+  display: none !important;
+  content: none !important;
+}
+
+.post-tail-tags a:hover {
+  background: #E98DA9;
+  color: #FFF8F3 !important;
+  transform: translateY(-1px);
+}
+
+/* 夜间模式标签 */
+body[data-mode="dark"] .post-tail-tags a {
+  background: rgba(217, 143, 165, 0.15);
+  color: #D9A1B2 !important;
+}
+
+body[data-mode="dark"] .post-tail-tags a:hover {
+  background: #C97B92;
+  color: #FFF8F3 !important;
+}
