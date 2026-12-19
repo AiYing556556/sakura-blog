@@ -21,14 +21,16 @@
   gap: 1.3rem
 
 .home-article
-  background-color: var(--background-color-transparent-1)
+ background-color: var(--background-color-transparent-1)
   backdrop-filter: blur(3px)
-  border-radius: 1rem
-  box-shadow: var(--meow-card-shadow)
+  border: 1px solid rgba(233, 141, 169, 0.16)
+  border-radius: 1.2rem
+  box-shadow: 0 0.55rem 1.6rem rgba(233, 141, 169, 0.12)
   overflow: hidden
-  transition: all .3s ease
+  transition: transform 0.28s ease, box-shadow 0.28s ease
   &:hover
-    transform: scale(1.015)
+    transform: translateY(-3px)
+    box-shadow: 0 0.85rem 2rem rgba(233, 141, 169, 0.17)
 
 .home-article-cover
   position: relative
