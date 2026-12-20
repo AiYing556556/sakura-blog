@@ -1013,3 +1013,44 @@ body[data-mode="dark"] #sakura-mode-toggle:hover {
   background: #D9BD84;
   color: #251D21;
 }
+/* 模式切换按钮：与搜索、菜单图标统一，不再使用独立圆底 */
+#sakura-mode-toggle {
+  width: 2rem !important;
+  height: 2rem !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0.65rem !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #E98DA9 !important;
+  transition:
+    transform 0.25s ease,
+    background-color 0.25s ease,
+    color 0.25s ease !important;
+}
+
+#sakura-mode-toggle svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+#sakura-mode-toggle:hover {
+  transform: rotate(18deg) !important;
+  border: none !important;
+  background: rgba(233, 141, 169, 0.12) !important;
+  color: #D97898 !important;
+}
+
+/* 深色模式也只显示图标，不出现深色圆底 */
+body[data-mode="dark"] #sakura-mode-toggle {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #D98FA5 !important;
+}
+
+body[data-mode="dark"] #sakura-mode-toggle:hover {
+  border: none !important;
+  background: rgba(217, 143, 165, 0.14) !important;
+  color: #E1A7B7 !important;
+}
