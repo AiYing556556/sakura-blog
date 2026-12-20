@@ -29,6 +29,3 @@
     "hexo-wordcount": "^6.0.1"
   }
 }
-cd ~/sakura-blog
-npx hexo clean
-npx hexo server -p 4050 -i 0.0.0.0
