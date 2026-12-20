@@ -567,3 +567,321 @@ body[data-mode="dark"] .post-tail-tags a:hover {
   background: #C97B92;
   color: #FFF8F3 !important;
 }
+/* ==================================================
+   小樱主题：页面、工具、搜索和友链视觉统一
+   ================================================== */
+
+:root {
+  --sakura-panel: rgba(255, 248, 243, 0.78);
+  --sakura-panel-strong: rgba(255, 248, 243, 0.94);
+  --sakura-line: rgba(233, 141, 169, 0.18);
+  --sakura-heading: #9B496C;
+  --sakura-chip: rgba(247, 199, 212, 0.28);
+  --sakura-code-bg: #2E2529;
+}
+
+body[data-mode="dark"] {
+  --sakura-panel: rgba(37, 29, 33, 0.86);
+  --sakura-panel-strong: rgba(37, 29, 33, 0.95);
+  --sakura-line: rgba(217, 143, 165, 0.18);
+  --sakura-heading: #D9A1B2;
+  --sakura-chip: rgba(217, 143, 165, 0.15);
+  --sakura-code-bg: #211A1D;
+}
+
+/* 归档、分类、标签页面容器 */
+.page-container {
+  padding: 1.8rem 0;
+}
+
+.page-content {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--sakura-line);
+  border-radius: 1.2rem;
+  box-shadow: 0 0.55rem 1.6rem rgba(233, 141, 169, 0.12);
+}
+
+.page-title {
+  padding: 1.5rem 2rem 0;
+}
+
+.page-title-content {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--sakura-heading);
+}
+
+.page-title-content h1 {
+  color: var(--sakura-heading);
+  font-size: 1.65rem;
+}
+
+.page-title-content .icon {
+  color: #E98DA9;
+}
+
+.category-container,
+.tag-container {
+  padding: 1.2rem 2rem 2rem;
+}
+
+.category-content {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.category-item {
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--sakura-line);
+  border-radius: 0.9rem;
+  background: var(--sakura-panel);
+}
+
+.category-name a {
+  color: var(--font-color);
+  font-weight: 600;
+}
+
+.category-name a:hover {
+  color: #E98DA9;
+}
+
+.category-count {
+  color: var(--sakura-heading);
+}
+
+.category-count span {
+  padding: 0.08rem 0.48rem;
+  border-radius: 999px;
+  background: var(--sakura-chip);
+}
+
+.tag-container a,
+#sidebar-tags-content a {
+  display: inline-flex;
+  align-items: center;
+  margin: 0.2rem 0.25rem 0.2rem 0;
+  padding: 0.14rem 0.58rem;
+  border-radius: 999px;
+  background: var(--sakura-chip);
+  color: var(--sakura-heading) !important;
+  line-height: 1.5;
+  transition: all 0.25s ease;
+}
+
+.tag-container a:hover,
+#sidebar-tags-content a:hover {
+  background: #E98DA9;
+  color: #FFF8F3 !important;
+  transform: translateY(-1px);
+}
+
+.archive-post {
+  margin: 0.8rem 0;
+  overflow: hidden;
+  border: 1px solid var(--sakura-line);
+  border-radius: 1rem;
+  background: var(--sakura-panel);
+}
+
+/* 代码块、行内代码和表格 */
+.markdown :not(pre) > code {
+  padding: 0.12rem 0.42rem;
+  border-radius: 0.45rem;
+  background: var(--sakura-chip);
+  color: var(--sakura-heading);
+}
+
+.markdown pre {
+  border: 1px solid rgba(242, 157, 182, 0.16);
+  border-radius: 1rem !important;
+  background: var(--sakura-code-bg) !important;
+  color: #F5E9EE !important;
+  box-shadow: 0 0.45rem 1.3rem rgba(32, 24, 28, 0.16);
+}
+
+.markdown pre code {
+  background: transparent !important;
+  color: inherit !important;
+}
+
+.markdown table {
+  overflow: hidden;
+  border: 1px solid var(--sakura-line);
+  border-radius: 0.8rem;
+}
+
+.markdown th {
+  background: var(--sakura-chip);
+  color: var(--sakura-heading);
+}
+
+.markdown tr:nth-child(even) td {
+  background: rgba(247, 199, 212, 0.08);
+}
+
+/* 右下角工具栏 */
+#toolbar > div,
+#toolbar > a,
+#toolbar button {
+  border: 1px solid var(--sakura-line) !important;
+  border-radius: 0.9rem !important;
+  background: var(--sakura-panel-strong) !important;
+  color: #E98DA9 !important;
+  box-shadow: 0 0.4rem 1.1rem rgba(32, 24, 28, 0.14);
+  transition:
+    transform 0.25s ease,
+    color 0.25s ease,
+    background-color 0.25s ease;
+}
+
+#toolbar > div:hover,
+#toolbar > a:hover,
+#toolbar button:hover {
+  background: #E98DA9 !important;
+  color: #FFF8F3 !important;
+  transform: translateY(-2px);
+}
+
+/* 搜索弹窗 */
+.search-overlay {
+  background: rgba(32, 24, 28, 0.28) !important;
+  backdrop-filter: blur(8px);
+}
+
+.search-container {
+  border: 1px solid var(--sakura-line) !important;
+  border-radius: 1.25rem !important;
+  background: var(--sakura-panel-strong) !important;
+  box-shadow: 0 1rem 2.5rem rgba(32, 24, 28, 0.22) !important;
+}
+
+.search-header {
+  border-bottom: 1px solid var(--sakura-line);
+}
+
+.search-input-box {
+  border-radius: 999px !important;
+  background: var(--sakura-chip) !important;
+}
+
+#search-input {
+  color: var(--font-color) !important;
+  background: transparent !important;
+}
+
+/* 碎碎念页面 */
+.sakura-page-intro {
+  margin: 0 0 1.5rem;
+  color: var(--font-color-light-1);
+  font-size: 1.05rem;
+}
+
+.sakura-journal {
+  display: grid;
+  gap: 1rem;
+}
+
+.sakura-note {
+  position: relative;
+  padding: 1rem 1.15rem 1rem 1.5rem;
+  border: 1px solid var(--sakura-line);
+  border-radius: 1rem;
+  background: var(--sakura-panel);
+  box-shadow: 0 0.4rem 1.2rem rgba(233, 141, 169, 0.1);
+}
+
+.sakura-note::before {
+  content: "";
+  position: absolute;
+  top: 1rem;
+  bottom: 1rem;
+  left: 0;
+  width: 4px;
+  border-radius: 999px;
+  background: linear-gradient(#F7C7D4, #E98DA9);
+}
+
+.sakura-note time {
+  display: block;
+  margin-bottom: 0.45rem;
+  color: #E98DA9;
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.05rem;
+}
+
+.sakura-note p {
+  margin: 0;
+  text-align: left;
+}
+
+/* 友链页面 */
+.friend-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.friend-card {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.9rem;
+  border: 1px solid var(--sakura-line);
+  border-radius: 1rem;
+  background: var(--sakura-panel);
+  color: var(--font-color) !important;
+  box-shadow: 0 0.4rem 1.2rem rgba(233, 141, 169, 0.1);
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.friend-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(233, 141, 169, 0.38);
+  box-shadow: 0 0.75rem 1.8rem rgba(233, 141, 169, 0.15);
+}
+
+.friend-avatar {
+  display: grid;
+  flex: 0 0 3.2rem;
+  width: 3.2rem;
+  height: 3.2rem;
+  place-items: center;
+  border-radius: 0.9rem;
+  background: linear-gradient(135deg, #F7C7D4, #E98DA9);
+  color: #FFF8F3;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.friend-body {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.friend-body strong {
+  color: var(--sakura-heading);
+}
+
+.friend-body small {
+  color: var(--font-color-light-1);
+}
+
+@media (max-width: 900px) {
+  .page-title {
+    padding: 1.1rem 1.2rem 0;
+  }
+
+  .category-container,
+  .tag-container {
+    padding: 1rem 1.2rem 1.4rem;
+  }
+}

@@ -54,11 +54,12 @@ font:
 
 # Navigation Bar
 menu:
-  # articles /archives || uc-archive
-  #   archives: /categories || uc-category
-  #   categories: /categories || uc-category
-  #   tags: /tags || uc-tag
-  # about: /about || uc-about
+  archives: '/archives || uc-archive'
+  categories: '/categories || uc-category'
+  tags: '/tags || uc-tag'
+  "碎碎念": '/essay || uc-bookmark'
+  "友链": '/friends || uc-friend'
+  about: '/about || uc-about'
 
 # Navigation Bar Configuration
 menu_options:
