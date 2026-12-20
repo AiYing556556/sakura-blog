@@ -885,3 +885,131 @@ body[data-mode="dark"] {
     padding: 1rem 1.2rem 1.4rem;
   }
 }
+/* 浅色模式：首页大标题改为莓果紫红 */
+body[data-mode="light"] #home-banner-title,
+body:not([data-mode]) #home-banner-title {
+  color: #8F4267 !important;
+  text-shadow:
+    0 1px 0 rgba(255, 248, 243, 0.82),
+    0 4px 12px rgba(233, 141, 169, 0.22) !important;
+}
+/* 深色模式：首页大标题改为柔和香槟金 */
+body[data-mode="dark"] #home-banner-title {
+  color: #D9BD84 !important;
+  text-shadow:
+    0 1px 0 rgba(0, 0, 0, 0.62),
+    0 4px 12px rgba(0, 0, 0, 0.48) !important;
+}
+/* ==================================================
+   最终版品牌文字配色
+   ================================================== */
+
+/* 浅色模式：所有 Aiying 统一为正文标题的莓果色 */
+body[data-mode="light"] #site-name h1,
+body[data-mode="light"] #site-name div,
+body[data-mode="light"] header[custom] #site-name h1,
+body[data-mode="light"] header[custom] #site-name div,
+body[data-mode="light"] #home-banner-title,
+body[data-mode="light"] #sidebar-info-name,
+body[data-mode="light"] .post-author,
+body[data-mode="light"] .post-author-name,
+body[data-mode="light"] .post-author a,
+body[data-mode="light"] #footer-copyright,
+body[data-mode="light"] #footer-copyright a,
+body[data-mode="light"] #menu-aside-info > a:last-child {
+  color: #9B496C !important;
+}
+
+body[data-mode="light"] #home-banner-title {
+  text-shadow:
+    0 1px 0 rgba(255, 248, 243, 0.78),
+    0 4px 12px rgba(155, 73, 108, 0.16) !important;
+}
+
+/* 深色模式：除头像下的名字外，统一为正文标题的灰粉 */
+body[data-mode="dark"] #site-name h1,
+body[data-mode="dark"] #site-name div,
+body[data-mode="dark"] header[custom] #site-name h1,
+body[data-mode="dark"] header[custom] #site-name div,
+body[data-mode="dark"] #home-banner-title,
+body[data-mode="dark"] .post-author,
+body[data-mode="dark"] .post-author-name,
+body[data-mode="dark"] .post-author a,
+body[data-mode="dark"] #footer-copyright,
+body[data-mode="dark"] #footer-copyright a,
+body[data-mode="dark"] #menu-aside-info > a:last-child {
+  color: #DDA3B5 !important;
+}
+
+body[data-mode="dark"] #home-banner-title {
+  text-shadow:
+    0 1px 0 rgba(0, 0, 0, 0.46),
+    0 4px 12px rgba(0, 0, 0, 0.42) !important;
+}
+
+/* 深色模式唯一保留的香槟金：头像下方的 Aiying */
+body[data-mode="dark"] #sidebar-info-name {
+  color: #D9BD84 !important;
+}
+/* 深色模式：魔法杖徽章与旁边文字保持接近的亮度 */
+body[data-mode="dark"] #site-icon img,
+body[data-mode="dark"] #menu-aside-info img {
+  filter: brightness(0.82) saturate(0.9) !important;
+}
+
+body[data-mode="dark"] #site-icon:hover img {
+  filter: brightness(0.94) saturate(0.95) !important;
+}
+/* 深色模式：首页大标题固定为香槟金 */
+body[data-mode="dark"] #home-banner-title {
+  color: #D9BD84 !important;
+  text-shadow:
+    0 1px 0 rgba(0, 0, 0, 0.58),
+    0 4px 12px rgba(0, 0, 0, 0.44) !important;
+}
+/* ==================================================
+   页头：浅色/深色模式快捷切换按钮
+   ================================================== */
+
+#sakura-mode-toggle {
+  display: grid;
+  width: 2.3rem;
+  height: 2.3rem;
+  padding: 0;
+  place-items: center;
+  border: 1px solid var(--sakura-line);
+  border-radius: 999px;
+  background: var(--sakura-panel);
+  color: #E98DA9;
+  cursor: pointer;
+  box-shadow: 0 0.3rem 0.9rem rgba(233, 141, 169, 0.12);
+  transition:
+    transform 0.25s ease,
+    background-color 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+#sakura-mode-toggle svg {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+#sakura-mode-toggle:hover {
+  transform: translateY(-2px) rotate(8deg);
+  border-color: rgba(233, 141, 169, 0.38);
+  background: #E98DA9;
+  color: #FFF8F3;
+}
+
+body[data-mode="dark"] #sakura-mode-toggle {
+  border-color: rgba(217, 189, 132, 0.3);
+  background: rgba(37, 29, 33, 0.62);
+  color: #D9BD84;
+  box-shadow: 0 0.3rem 0.9rem rgba(0, 0, 0, 0.22);
+}
+
+body[data-mode="dark"] #sakura-mode-toggle:hover {
+  background: #D9BD84;
+  color: #251D21;
+}
