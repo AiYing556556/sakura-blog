@@ -1457,3 +1457,14 @@ body[data-mode="dark"] figure.highlight:not(.code-container figure.highlight) {
     opacity: 0.12 !important;
   }
 }
+@media screen and (max-width: 700px) {
+  .post-copyright-icon {
+    opacity: 0.18 !important;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .post-copyright-icon {
+    opacity: 0.16 !important;
+  }
+}

@@ -72,7 +72,7 @@ if theme.font.custom
     link(rel="preconnect" href=code_font_link)
 
 != css('css/style')
-link(rel="stylesheet" href=url_for('/css/sakura-custom.css'))
+link(rel="stylesheet", href=url_for("/css/sakura-custom.css") + "?v=20261222")
 script(defer src=url_for('/js/sakura-click.js'))
 script(defer src=url_for('/js/theme-toggle.js'))
 
