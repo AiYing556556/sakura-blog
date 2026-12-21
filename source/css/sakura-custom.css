@@ -1279,3 +1279,181 @@ body[data-mode="dark"] figure.highlight:not(.code-container figure.highlight) {
     opacity: 0.065 !important;
   }
 }
+/* ==========================================================
+   手机端兼容补充
+   ========================================================== */
+
+@media screen and (max-width: 768px) {
+  .post.markdown {
+    max-width: 100% !important;
+    overflow-wrap: anywhere;
+  }
+
+  body .post.markdown .code-container[code-lang] {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow: hidden !important;
+  }
+
+  body .post.markdown .code-container[code-lang] .codebox,
+  body .post.markdown .code-container[code-lang] figure.highlight,
+  body .post.markdown .code-container[code-lang] .code {
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+  body .post.markdown .code-container[code-lang] .code pre {
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  /* 缩小右下角工具栏，避免挡住正文和代码块 */
+  #toolbar {
+    right: 0.35rem !important;
+    bottom: 0.7rem !important;
+    gap: 0.35rem !important;
+    transform: scale(0.78) !important;
+    transform-origin: right bottom !important;
+    z-index: 49;
+  }
+
+  #toolbar > div,
+  #toolbar > a,
+  #toolbar button {
+    border-radius: 0.75rem !important;
+    box-shadow: 0 0.25rem 0.7rem rgba(32, 24, 28, 0.12) !important;
+  }
+
+  /* 版权框增加可用宽度，星之杖移到右下角 */
+  .post-copyright {
+    padding: 0.95rem 1rem 1rem !important;
+  }
+
+  .post-copyright-icon {
+    top: auto !important;
+    right: -0.35rem !important;
+    bottom: -0.45rem !important;
+    height: 34% !important;
+    max-width: 36% !important;
+    opacity: 0.06 !important;
+    transform: rotate(346deg) !important;
+    object-fit: contain !important;
+  }
+
+  /* 手机滚动条不要过宽 */
+  *::-webkit-scrollbar {
+    width: 5px !important;
+    height: 5px !important;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .post-copyright {
+    padding: 0.85rem 0.9rem 0.9rem !important;
+  }
+
+  .post-copyright-icon {
+    right: -0.45rem !important;
+    bottom: -0.35rem !important;
+    height: 28% !important;
+    max-width: 30% !important;
+    opacity: 0.05 !important;
+  }
+}
+/* ==========================================================
+   手机端兼容补充
+   ========================================================== */
+
+@media screen and (max-width: 768px) {
+  .post.markdown {
+    max-width: 100% !important;
+    overflow-wrap: anywhere;
+  }
+
+  body .post.markdown .code-container[code-lang] {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow: hidden !important;
+  }
+
+  body .post.markdown .code-container[code-lang] .codebox,
+  body .post.markdown .code-container[code-lang] figure.highlight,
+  body .post.markdown .code-container[code-lang] .code {
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+  body .post.markdown .code-container[code-lang] .code pre {
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  /* 缩小右下角工具栏，避免挡住正文和代码块 */
+  #toolbar {
+    right: 0.35rem !important;
+    bottom: 0.7rem !important;
+    gap: 0.35rem !important;
+    transform: scale(0.78) !important;
+    transform-origin: right bottom !important;
+    z-index: 49;
+  }
+
+  #toolbar > div,
+  #toolbar > a,
+  #toolbar button {
+    border-radius: 0.75rem !important;
+    box-shadow: 0 0.25rem 0.7rem rgba(32, 24, 28, 0.12) !important;
+  }
+
+  /* 版权框增加可用宽度，星之杖移到右下角 */
+  .post-copyright {
+    padding: 0.95rem 1rem 1rem !important;
+  }
+
+  .post-copyright-icon {
+    top: auto !important;
+    right: -0.35rem !important;
+    bottom: -0.45rem !important;
+    height: 34% !important;
+    max-width: 36% !important;
+    opacity: 0.06 !important;
+    transform: rotate(346deg) !important;
+    object-fit: contain !important;
+  }
+
+  /* 手机滚动条不要过宽 */
+  *::-webkit-scrollbar {
+    width: 5px !important;
+    height: 5px !important;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .post-copyright {
+    padding: 0.85rem 0.9rem 0.9rem !important;
+  }
+
+  .post-copyright-icon {
+    right: -0.45rem !important;
+    bottom: -0.35rem !important;
+    height: 28% !important;
+    max-width: 30% !important;
+    opacity: 0.05 !important;
+  }
+}
+/* 提高手机端星之杖水印可见度，不改变位置和大小 */
+@media screen and (max-width: 700px) {
+  .post-copyright-icon {
+    opacity: 0.14 !important;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .post-copyright-icon {
+    opacity: 0.12 !important;
+  }
+}
