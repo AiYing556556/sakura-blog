@@ -14,7 +14,10 @@ date: 2026-12-19 12:00:00
     </span>
   </a>
 
-   <a class="friend-card" href="https://yuu–blog.top/" target="_blank" rel="noopener">
+   <a class="friend-card"
+   href="https://yuu-blog.top"
+   target="_blank"
+   rel="noopener noreferrer">
     <span class="friend-avatar">Y</span>
     <span class="friend-body">
       <strong>Yuu · Blog</strong>
