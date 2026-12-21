@@ -1219,3 +1219,12 @@ body[data-mode="dark"] .post-copyright::after {
     flex: 1 1 100% !important;
   }
 }
+@media (max-width: 1200px) {
+  #home-sidebar {
+    display: block !important;
+    visibility: visible !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-top: 1rem !important;
+  }
+}
