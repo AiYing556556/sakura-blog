@@ -1145,3 +1145,137 @@ body[data-mode="dark"] figure.highlight:not(.code-container figure.highlight) {
     opacity: 0.10 !important;
   }
 }
+/* 浅色模式：代码块奶莓粉配色 */
+:root {
+  --sakura-code-paper: #FDEEF3;
+  --sakura-code-head: #F9E0E9;
+  --sakura-code-border: rgba(233, 141, 169, 0.26);
+  --sakura-code-line: rgba(233, 141, 169, 0.22);
+  --sakura-code-text: #533D47;
+  --sakura-code-muted: #AA7C8C;
+}
+/* ==========================================================
+   手机端修整：代码块和版权框星之杖
+   ========================================================== */
+
+@media screen and (max-width: 768px) {
+  /* 代码块外层只保留一张卡片 */
+  body .post.markdown .code-container[code-lang] {
+    margin: 1rem 0 !important;
+    border: 1px solid var(--sakura-code-border) !important;
+    border-radius: 12px !important;
+    background: linear-gradient(
+      to bottom,
+      var(--sakura-code-head) 0,
+      var(--sakura-code-head) 43px,
+      var(--sakura-code-border) 43px,
+      var(--sakura-code-border) 44px,
+      var(--sakura-code-paper) 44px
+    ) !important;
+    box-shadow: none !important;
+  }
+
+  /* 去掉手机端重新出现的内层粉色卡片 */
+  body .post.markdown .code-container[code-lang] .codebox,
+  body .post.markdown .code-container[code-lang] figure.highlight,
+  body .post.markdown .code-container[code-lang] .highlight {
+    margin: 0 !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+
+  /* 强制保留三枚空心细环 */
+  body .post.markdown .code-container[code-lang]::before {
+    content: "" !important;
+    display: block !important;
+    position: absolute !important;
+    top: 15px !important;
+    left: 14px !important;
+    width: 36px !important;
+    height: 12px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    transform: none !important;
+    opacity: 1 !important;
+    background:
+      radial-gradient(
+        circle at 6px 6px,
+        var(--sakura-code-paper) 0 2px,
+        #E98DA9 2.3px 3.6px,
+        transparent 3.9px
+      ),
+      radial-gradient(
+        circle at 18px 6px,
+        var(--sakura-code-paper) 0 2px,
+        #8FB8CF 2.3px 3.6px,
+        transparent 3.9px
+      ),
+      radial-gradient(
+        circle at 30px 6px,
+        var(--sakura-code-paper) 0 2px,
+        #D5AA55 2.3px 3.6px,
+        transparent 3.9px
+      ) !important;
+    background-repeat: no-repeat !important;
+  }
+
+  /* 强制保留语言名称 */
+  body .post.markdown .code-container[code-lang]::after {
+    content: attr(code-lang) !important;
+    display: block !important;
+    position: absolute !important;
+    top: 9px !important;
+    left: 56px !important;
+    width: auto !important;
+    height: 24px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    color: var(--sakura-code-text) !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    font-size: 0.9rem !important;
+    font-weight: 600 !important;
+    line-height: 24px !important;
+    transform: none !important;
+    opacity: 1 !important;
+  }
+
+  /* 手机端代码区域紧凑一点 */
+  body .post.markdown .code-container[code-lang] .gutter pre {
+    padding: 12px 8px !important;
+    background: transparent !important;
+    color: var(--sakura-code-muted) !important;
+  }
+
+  body .post.markdown .code-container[code-lang] .code pre {
+    padding: 12px 12px 12px 9px !important;
+    background: transparent !important;
+    color: var(--sakura-code-text) !important;
+    font-size: 0.82rem !important;
+    line-height: 1.6 !important;
+  }
+}
+
+/* 手机端星之杖缩小并移到右下角，不再占文字区域 */
+@media screen and (max-width: 700px) {
+  .post-copyright-icon {
+    right: -0.65rem !important;
+    height: 62% !important;
+    opacity: 0.08 !important;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .post-copyright-icon {
+    right: -0.75rem !important;
+    height: 52% !important;
+    opacity: 0.065 !important;
+  }
+}
