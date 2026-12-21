@@ -1076,3 +1076,451 @@ body[data-mode="dark"] .banner-title {
     0 1px 0 rgba(0, 0, 0, 0.5),
     0 4px 12px rgba(0, 0, 0, 0.42) !important;
 }
+/* ==========================================================
+   代码块最终样式：暖白纸面 + 花瓣圆点
+   ========================================================== */
+
+body,
+body[data-mode="light"],
+body:not([data-mode]) {
+  --sakura-code-bg: #FFF9FA;
+  --sakura-code-paper: #FFF9FA;
+  --sakura-code-head: #FFF4F7;
+  --sakura-code-border: rgba(233, 141, 169, 0.22);
+  --sakura-code-line: rgba(233, 141, 169, 0.18);
+  --sakura-code-text: #57414B;
+  --sakura-code-muted: #A98290;
+
+  --sakura-code-keyword: #CC6D8C;
+  --sakura-code-string: #917398;
+  --sakura-code-number: #BA8358;
+  --sakura-code-function: #6F93A7;
+  --sakura-code-attr: #B57086;
+  --sakura-code-comment: #9A7E89;
+}
+
+body[data-mode="dark"] {
+  --sakura-code-bg: #271F23;
+  --sakura-code-paper: #271F23;
+  --sakura-code-head: #2D2227;
+  --sakura-code-border: rgba(244, 211, 122, 0.20);
+  --sakura-code-line: rgba(244, 211, 122, 0.14);
+  --sakura-code-text: #EEE2E7;
+  --sakura-code-muted: #AA929C;
+
+  --sakura-code-keyword: #E595AF;
+  --sakura-code-string: #C5A5CD;
+  --sakura-code-number: #DFB07C;
+  --sakura-code-function: #9FC5D9;
+  --sakura-code-attr: #D99AB0;
+  --sakura-code-comment: #947B85;
+}
+
+/* 外层只保留一张纸，不再套第二层卡片 */
+.code-container,
+figure.highlight:not(.code-container figure.highlight) {
+  margin: 1.5rem 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: var(--sakura-code-paper) !important;
+  border: 1px solid var(--sakura-code-border) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 6px 18px rgba(233, 141, 169, 0.08) !important;
+}
+
+body[data-mode="dark"] .code-container,
+body[data-mode="dark"] figure.highlight:not(.code-container figure.highlight) {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16) !important;
+}
+
+/* 顶部栏：淡粉纸签，不使用灰色背景 */
+.code-container .code-header,
+.post .code-header {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  min-height: 40px !important;
+  padding: 8px 14px !important;
+  color: var(--sakura-code-text) !important;
+  background: var(--sakura-code-head) !important;
+  border: 0 !important;
+  border-bottom: 1px solid var(--sakura-code-border) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* 三个圆点改成三片小花瓣 */
+.code-dots,
+.window-controls {
+  display: flex !important;
+  align-items: center !important;
+  gap: 7px !important;
+}
+
+.code-dots > *,
+.window-controls > *,
+.code-header .dot {
+  display: inline-block !important;
+  width: 7px !important;
+  height: 7px !important;
+  min-width: 7px !important;
+  min-height: 7px !important;
+  padding: 0 !important;
+  border-radius: 70% 30% 70% 30% !important;
+  border: 1px solid rgba(233, 141, 169, 0.55) !important;
+  background: #F7C7D4 !important;
+  box-shadow: none !important;
+  opacity: 1 !important;
+  transform: rotate(18deg);
+}
+
+.code-dots > *:nth-child(2),
+.window-controls > *:nth-child(2),
+.code-header .dot:nth-child(2) {
+  background: #B9D6E8 !important;
+  border-color: rgba(111, 147, 167, 0.55) !important;
+}
+
+.code-dots > *:nth-child(3),
+.window-controls > *:nth-child(3),
+.code-header .dot:nth-child(3) {
+  background: #F4D37A !important;
+  border-color: rgba(186, 140, 69, 0.50) !important;
+}
+
+/* Bash 等语言名称与文章正文同色 */
+.code-title,
+.code-language,
+.code-header [class*="language"],
+.code-header strong {
+  color: var(--sakura-code-text) !important;
+  background: transparent !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em;
+}
+
+/* 右上角箭头、复制按钮去掉灰底 */
+.code-header button,
+.code-header a {
+  color: var(--sakura-code-muted) !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.code-header svg {
+  color: var(--sakura-code-muted) !important;
+  opacity: 0.82;
+}
+
+/* 内层全部透明，防止再次出现嵌套卡片 */
+.code-container figure.highlight,
+.code-container .highlight,
+.code-container .code-body,
+.code-container .code-content,
+.code-container .code-block {
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: var(--sakura-code-paper) !important;
+  box-shadow: none !important;
+}
+
+.code-container table {
+  width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-collapse: collapse !important;
+  background: transparent !important;
+}
+
+.code-container td {
+  border: 0 !important;
+  background: transparent !important;
+}
+
+/* 行号保留：去掉灰色胶囊，改成右侧细线 */
+.code-container .gutter,
+.code-container .line-numbers {
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-right: 1px solid var(--sakura-code-line) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.code-container .gutter pre,
+.code-container .line-numbers pre {
+  margin: 0 !important;
+  padding: 16px 10px 16px 14px !important;
+  color: var(--sakura-code-muted) !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  text-align: right !important;
+}
+
+.code-container .lineno,
+.code-container .line-number {
+  color: var(--sakura-code-muted) !important;
+  background: transparent !important;
+  opacity: 0.82;
+}
+
+/* 代码正文：与文章纸色统一 */
+.code-container .code,
+.code-container .code pre,
+.code-container > figure.highlight > pre,
+.code-container > .highlight > pre {
+  margin: 0 !important;
+  background: transparent !important;
+  color: var(--sakura-code-text) !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.code-container .code pre,
+.code-container > figure.highlight > pre,
+.code-container > .highlight > pre {
+  padding: 16px 16px 16px 12px !important;
+  overflow-x: auto !important;
+}
+
+.code-container pre code {
+  padding: 0 !important;
+  color: inherit !important;
+  background: transparent !important;
+}
+
+/* 语法颜色：柔和但能看清 */
+.markdown figure.highlight .comment,
+.markdown figure.highlight .quote,
+.markdown .hljs-comment {
+  color: var(--sakura-code-comment) !important;
+  font-style: italic;
+}
+
+.markdown figure.highlight .keyword,
+.markdown figure.highlight .selector-tag,
+.markdown figure.highlight .doctag,
+.markdown .hljs-keyword,
+.markdown .token.keyword {
+  color: var(--sakura-code-keyword) !important;
+}
+
+.markdown figure.highlight .string,
+.markdown figure.highlight .regexp,
+.markdown figure.highlight .template-tag,
+.markdown .hljs-string,
+.markdown .token.string {
+  color: var(--sakura-code-string) !important;
+}
+
+.markdown figure.highlight .number,
+.markdown figure.highlight .literal,
+.markdown figure.highlight .symbol,
+.markdown .hljs-number,
+.markdown .token.number {
+  color: var(--sakura-code-number) !important;
+}
+
+.markdown figure.highlight .title,
+.markdown figure.highlight .function,
+.markdown figure.highlight .built_in,
+.markdown figure.highlight .type,
+.markdown .hljs-title,
+.markdown .hljs-built_in,
+.markdown .token.function {
+  color: var(--sakura-code-function) !important;
+}
+
+.markdown figure.highlight .attr,
+.markdown figure.highlight .attribute,
+.markdown figure.highlight .property,
+.markdown figure.highlight .variable,
+.markdown .hljs-attr,
+.markdown .hljs-variable,
+.markdown .token.property {
+  color: var(--sakura-code-attr) !important;
+}
+
+.markdown figure.highlight .line,
+.markdown figure.highlight pre,
+.markdown .code pre {
+  color: var(--sakura-code-text) !important;
+  line-height: 1.65 !important;
+}
+/* 修复代码块折叠后只剩一条线 */
+.code-container,
+.code-block {
+  min-height: 42px !important;
+}
+
+.code-container .code-header,
+.code-block .code-header {
+  display: flex !important;
+  min-height: 40px !important;
+  height: auto !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  transform: none !important;
+  pointer-events: auto !important;
+}
+/* ==========================================================
+   修复 Meow 真实代码块顶部栏
+   ========================================================== */
+
+.code-container {
+  position: relative !important;
+  background: linear-gradient(
+    to bottom,
+    var(--sakura-code-head, #FFF4F7) 0,
+    var(--sakura-code-head, #FFF4F7) 42px,
+    var(--sakura-code-border, rgba(233, 141, 169, 0.22)) 42px,
+    var(--sakura-code-border, rgba(233, 141, 169, 0.22)) 43px,
+    var(--sakura-code-paper, #FFF9FA) 43px
+  ) !important;
+}
+
+/* 三个圆点改成三片小花瓣 */
+.code-container::before {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  top: 15px !important;
+  left: 16px !important;
+  width: 7px !important;
+  height: 7px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 65% 10% 65% 10% !important;
+  background: #E98DA9 !important;
+  box-shadow:
+    10px 0 0 #B9D6E8,
+    20px 0 0 #F4D37A !important;
+  transform: none !important;
+  opacity: 1 !important;
+}
+
+/* Bash 等语言名称与文章正文同色 */
+.code-container::after {
+  content: attr(code-lang) !important;
+  display: block !important;
+  position: absolute !important;
+  top: 10px !important;
+  left: 52px !important;
+  width: auto !important;
+  height: auto !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  color: var(--sakura-code-text, #57414B) !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em !important;
+  transform: none !important;
+  opacity: 1 !important;
+}
+
+/* 右侧折叠和复制图标 */
+.code-fold,
+.code-copy {
+  opacity: 0.62 !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.code-fold:hover,
+.code-copy:hover {
+  opacity: 1 !important;
+}
+
+/* 折叠后始终保留顶部栏，不再缩成一条线 */
+.code-container {
+  min-height: 43px !important;
+}
+/* ==========================================================
+   代码块顶部栏最终修正：三枚细环 + 语言标签
+   ========================================================== */
+
+.post.markdown .code-container[code-lang] {
+  min-height: 44px !important;
+  background: linear-gradient(
+    to bottom,
+    var(--sakura-code-head, #FFF4F7) 0,
+    var(--sakura-code-head, #FFF4F7) 43px,
+    var(--sakura-code-border, rgba(233, 141, 169, 0.22)) 43px,
+    var(--sakura-code-border, rgba(233, 141, 169, 0.22)) 44px,
+    var(--sakura-code-paper, #FFF9FA) 44px
+  ) !important;
+}
+
+/* 三枚空心细环：樱粉、天蓝、浅金 */
+.post.markdown .code-container[code-lang]::before {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  top: 15px !important;
+  left: 16px !important;
+  width: 36px !important;
+  height: 12px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  transform: none !important;
+  opacity: 1 !important;
+
+  background:
+    radial-gradient(
+      circle at 6px 6px,
+      var(--sakura-code-paper, #FFF9FA) 0 2px,
+      #E98DA9 2.3px 3.6px,
+      transparent 3.9px
+    ),
+    radial-gradient(
+      circle at 18px 6px,
+      var(--sakura-code-paper, #FFF9FA) 0 2px,
+      #8FB8CF 2.3px 3.6px,
+      transparent 3.9px
+    ),
+    radial-gradient(
+      circle at 30px 6px,
+      var(--sakura-code-paper, #FFF9FA) 0 2px,
+      #D5AA55 2.3px 3.6px,
+      transparent 3.9px
+    ) !important;
+
+  background-repeat: no-repeat !important;
+}
+
+/* Bash 等语言名称，放在细环右侧，使用文章正文色 */
+.post.markdown .code-container[code-lang]::after {
+  content: attr(code-lang) !important;
+  display: block !important;
+  position: absolute !important;
+  top: 9px !important;
+  left: 58px !important;
+  width: auto !important;
+  height: 24px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+
+  color: var(--sakura-code-text, #57414B) !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+
+  font-size: 0.94rem !important;
+  font-weight: 600 !important;
+  line-height: 24px !important;
+  letter-spacing: 0.02em !important;
+  transform: none !important;
+  opacity: 1 !important;
+}
