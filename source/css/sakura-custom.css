@@ -1524,3 +1524,34 @@ body[data-mode="dark"] figure.highlight:not(.code-container figure.highlight) {
   transform: none !important;
   opacity: 1 !important;
 }
+/* 版权框星之杖：窄屏/页面放大时缩小显示，不隐藏 */
+.post-copyright {
+  isolation: isolate;
+}
+
+.post-copyright > :not(.post-copyright-icon) {
+  position: relative;
+  z-index: 1;
+}
+
+.post-copyright-icon {
+  display: block !important;
+  z-index: 0 !important;
+  pointer-events: none !important;
+}
+
+@media screen and (max-width: 1100px) {
+  .post-copyright-icon {
+    right: 0.7rem !important;
+    height: 105% !important;
+    opacity: 0.13 !important;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .post-copyright-icon {
+    right: 0.25rem !important;
+    height: 88% !important;
+    opacity: 0.10 !important;
+  }
+}
