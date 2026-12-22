@@ -1568,3 +1568,35 @@ body[data-mode="dark"] figure.highlight:not(.code-container figure.highlight) {
     line-height: 1.45 !important;
   }
 }
+/* 电脑端友链卡片：覆盖主题对第二张卡片的额外高度 */
+@media screen and (min-width: 701px) {
+  body .page-content .friend-grid > .friend-card {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    padding: 0.8rem 1rem !important;
+    align-items: center !important;
+    align-content: center !important;
+  }
+
+  body .page-content .friend-grid > .friend-card .friend-body {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-self: center !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    gap: 0.15rem !important;
+  }
+
+  body .page-content .friend-grid > .friend-card .friend-body > * {
+    flex: 0 0 auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  body .page-content .friend-grid > .friend-card br {
+    display: none !important;
+  }
+}
