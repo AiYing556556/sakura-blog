@@ -1745,3 +1745,45 @@ body .post.markdown .code-container[code-lang] .line {
     align-items: center !important;
   }
 }
+/* 放大/窄屏：个人侧栏占满整行，并始终显示在文章和分页下方 */
+@media screen and (max-width: 1300px) {
+  #home-content {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 1.5rem !important;
+  }
+
+  #home-content > :not(#home-sidebar) {
+    order: 1 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  body #home-content > #home-sidebar {
+    order: 2 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 1.5rem 0 0 !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+
+  body #home-content > #home-sidebar .sidebar-card {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+  }
+
+  body #home-content #home-sidebar #sidebar-info {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+}
