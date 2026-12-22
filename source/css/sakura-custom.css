@@ -1703,3 +1703,45 @@ body .post.markdown .code-container[code-lang] .line {
     opacity: 0.10 !important;
   }
 }
+/* 页面放大或窄屏时：文章在前，个人侧栏在后 */
+@media screen and (max-width: 1300px) {
+  #home-content {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 1.5rem !important;
+  }
+
+  #home-content > * {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* 文章列表和分页放前面 */
+  #home-content > :not(#home-sidebar) {
+    order: 1 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* 个人侧栏放文章列表下面 */
+  #home-sidebar {
+    order: 2 !important;
+    width: 100% !important;
+    max-width: 36rem !important;
+    height: auto !important;
+    margin: 1.5rem auto 0 !important;
+  }
+
+  #home-sidebar .sidebar-card {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* 恢复个人介绍卡原有的居中纵向布局 */
+  #home-sidebar #sidebar-info {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+}
