@@ -1787,3 +1787,34 @@ body .post.markdown .code-container[code-lang] .line {
     align-items: center !important;
   }
 }
+/* 友链图片头像 */
+.friend-avatar {
+  overflow: hidden !important;
+}
+
+.friend-avatar img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  border-radius: inherit !important;
+}
+/* 友链头像：强制完整铺满，避免露出底色 */
+.friend-avatar {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.friend-avatar img {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  padding: 0 !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  border-radius: inherit !important;
+}
