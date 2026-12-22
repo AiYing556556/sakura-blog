@@ -1600,3 +1600,106 @@ body[data-mode="dark"] figure.highlight:not(.code-container figure.highlight) {
     display: none !important;
   }
 }
+/* ==========================================================
+   代码块行号对齐 + 去除多余空白 + 手机端星之杖
+   ========================================================== */
+
+body .post.markdown .code-container[code-lang] {
+  margin: 1rem 0 !important;
+}
+
+body .post.markdown .code-container[code-lang] .codebox {
+  margin: 0 !important;
+  padding: 44px 0 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+body .post.markdown .code-container[code-lang] table {
+  width: 100% !important;
+  table-layout: fixed !important;
+}
+
+body .post.markdown .code-container[code-lang] .gutter {
+  width: 2.8rem !important;
+}
+
+body .post.markdown .code-container[code-lang] .code {
+  width: auto !important;
+  min-width: 0 !important;
+}
+
+/* 行号和代码保持相同字号、行高、上下内边距 */
+body .post.markdown .code-container[code-lang] .gutter pre,
+body .post.markdown .code-container[code-lang] .code pre {
+  padding-top: 10px !important;
+  padding-bottom: 10px !important;
+  line-height: 1.6 !important;
+  white-space: pre !important;
+  overflow-wrap: normal !important;
+  word-break: normal !important;
+}
+
+body .post.markdown .code-container[code-lang] .gutter pre {
+  padding-right: 8px !important;
+  padding-left: 12px !important;
+}
+
+body .post.markdown .code-container[code-lang] .code pre {
+  padding-right: 12px !important;
+  padding-left: 8px !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch;
+}
+
+body .post.markdown .code-container[code-lang] .line {
+  line-height: 1.6 !important;
+  white-space: pre !important;
+}
+
+@media screen and (max-width: 768px) {
+  body .post.markdown .code-container[code-lang] {
+    margin: 0.85rem 0 !important;
+  }
+
+  body .post.markdown .code-container[code-lang] .gutter {
+    width: 2.5rem !important;
+  }
+
+  body .post.markdown .code-container[code-lang] .gutter pre,
+  body .post.markdown .code-container[code-lang] .code pre {
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+    font-size: 0.82rem !important;
+    line-height: 1.6 !important;
+  }
+}
+
+/* 手机端星之杖：恢复电脑端右侧淡背景效果 */
+@media screen and (max-width: 700px) {
+  .post-copyright-icon {
+    position: absolute !important;
+    top: 50% !important;
+    right: -1rem !important;
+    bottom: auto !important;
+
+    display: block !important;
+    height: 118% !important;
+    max-width: none !important;
+
+    margin: 0 !important;
+    opacity: 0.11 !important;
+    transform: translateY(-50%) rotate(346deg) !important;
+    object-fit: contain !important;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .post-copyright-icon {
+    right: -1.1rem !important;
+    height: 105% !important;
+    opacity: 0.10 !important;
+  }
+}
