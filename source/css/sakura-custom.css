@@ -1468,3 +1468,103 @@ body[data-mode="dark"] figure.highlight:not(.code-container figure.highlight) {
     opacity: 0.16 !important;
   }
 }
+/* ==========================================================
+   手机端：友链卡片紧凑 + 修复代码块首行重叠
+   ========================================================== */
+
+@media screen and (max-width: 768px) {
+  /* 给代码块标题栏留出高度，避免第一行被压住 */
+  body .post.markdown .code-container[code-lang] .codebox {
+    margin-top: 44px !important;
+  }
+}
+
+@media screen and (max-width: 700px) {
+  /* 友链卡片缩小 */
+  .friend-grid {
+    grid-template-columns: 1fr !important;
+    gap: 0.65rem !important;
+  }
+
+  .friend-card {
+    min-height: 0 !important;
+    padding: 0.65rem 0.75rem !important;
+    gap: 0.65rem !important;
+    border-radius: 0.85rem !important;
+    box-shadow: 0 0.25rem 0.8rem rgba(233, 141, 169, 0.08) !important;
+  }
+
+  .friend-avatar {
+    flex: 0 0 2.45rem !important;
+    width: 2.45rem !important;
+    height: 2.45rem !important;
+    border-radius: 0.7rem !important;
+    font-size: 1rem !important;
+  }
+
+  .friend-body {
+    gap: 0.1rem !important;
+  }
+
+  .friend-body strong {
+    font-size: 0.94rem !important;
+    line-height: 1.35 !important;
+  }
+
+  .friend-body small {
+    display: block;
+    font-size: 0.76rem !important;
+    line-height: 1.4 !important;
+  }
+
+  .sakura-page-intro {
+    margin-bottom: 1rem !important;
+    font-size: 0.95rem !important;
+  }
+}
+/* 电脑端友链卡片：按内容收紧并垂直居中 */
+@media screen and (min-width: 701px) {
+  .friend-grid {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)) !important;
+    align-items: start !important;
+    gap: 1rem !important;
+  }
+
+  .friend-card {
+    height: auto !important;
+    min-height: 0 !important;
+    align-self: start !important;
+    align-items: center !important;
+    padding: 0.8rem 1rem !important;
+  }
+
+  .friend-avatar {
+    flex: 0 0 3rem !important;
+    width: 3rem !important;
+    height: 3rem !important;
+    font-size: 1.15rem !important;
+  }
+
+  .friend-body {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-self: center !important;
+    height: auto !important;
+    min-height: 0 !important;
+    gap: 0.15rem !important;
+  }
+
+  .friend-body strong,
+  .friend-body small {
+    margin: 0 !important;
+  }
+
+  .friend-body strong {
+    line-height: 1.4 !important;
+  }
+
+  .friend-body small {
+    line-height: 1.45 !important;
+  }
+}
