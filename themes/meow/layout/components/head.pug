@@ -72,9 +72,9 @@ if theme.font.custom
     link(rel="preconnect" href=code_font_link)
 
 != css('css/style')
-link(rel="stylesheet", href=url_for("/css/sakura-custom.css") + "?v=20261222")
-script(defer src=url_for('/js/sakura-click.js'))
-script(defer src=url_for('/js/theme-toggle.js'))
+link(rel="stylesheet", href=url_for("/css/sakura-custom.css") + "?v=" + date(Date.now(), "YYYYMMDDHHmmss"))
+script(defer src=url_for("/js/sakura-click.js") + "?v=" + date(Date.now(), "YYYYMMDDHHmmss"))
+script(defer src=url_for("/js/theme-toggle.js") + "?v=" + date(Date.now(), "YYYYMMDDHHmmss"))
 
 case page.type
   when "essay"
